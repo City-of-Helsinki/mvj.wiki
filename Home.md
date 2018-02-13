@@ -1,0 +1,1 @@
+This is the wiki for the City of Helsinki ground rental system.
