@@ -1,4 +1,4 @@
-The legacy data comes from an oracle database. It is imported into the system with a management command, `python manage.py legacy_import`. The script assumes that you have an .env file in the root directory that contains at least the following: 
+The legacy data comes from an oracle database. It is imported into the system with a management command, `python manage.py legacy_import`. The script assumes that you have a `.env` file in the root directory that contains at least the following: 
 ```
 LEGACY_USER='database username here'
 LEGACY_PASSWORD='database password here'
